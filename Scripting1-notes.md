@@ -1,0 +1,1 @@
+A scripting project in which the script [sysinfo.sh](https://github.com/wkloppenberg/CSI230-Scripting1/blob/main/sysinfo.sh) captures system information and writes it to the HTML file [sysinfo.html](https://github.com/wkloppenberg/CSI230-Scripting1/blob/main/sysinfo.html).
